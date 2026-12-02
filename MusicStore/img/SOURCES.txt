@@ -1,0 +1,10 @@
+electric.jpg — https://api.emdmusic.com/media/preview/picture/1280x1024-90/78/35578_1597317629.jpg
+bass.jpg — https://www.shearersmusic.co.nz/cdn/shop/products/actionbassplus.jpg?v=1589278638
+keyboard.jpg — https://www.yamaha.com/yamahavgn/PIM/Images/PSR-E373-a-0001_8345ec1b71530ae37a202fec3d142936.jpg
+drums.jpg — https://images.unsplash.com/photo-1630340338969-1e39ed367d06?w=900&q=80
+violin.jpg — https://fiddlershop.com/cdn/shop/articles/343463452_1200x1200_crop_center.jpg?v=1654713651
+ukulele.jpg — https://images.unsplash.com/photo-1556449895-a33c9dba33dd?w=900&q=80
+
+guitar-playing.mp4 — Enrique Silva / Pexels
+https://www.pexels.com/video/person-playing-an-acoustic-guitar-4699296/
+License: https://www.pexels.com/license/

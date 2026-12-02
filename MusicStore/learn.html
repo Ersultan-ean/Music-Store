@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tempo Music Store: instruments and simple guides for your first steps in music.">
+    <title>
+      Learn | Tempo Music Store
+    </title>
+    <script src="js/tailwind.js"></script>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="musicstore.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/learn.js" defer></script>
+  </head>
+  <body class="bg-neutral-50 text-neutral-900 font-sans text-base leading-relaxed">
+    <a class="absolute top-[-80px] left-4 bg-white text-black px-4 py-2
+      focus:top-2 hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400" href="#main-content">
+      Skip to content
+    </a>
+    <header class="bg-neutral-900 text-white border-b border-neutral-700">
+      <div class="w-[90%] max-w-[1120px] mx-auto flex flex-wrap justify-between items-center
+        gap-4 min-h-[90px] py-4 md:py-0">
+        <a class="text-4xl font-bold font-serif leading-tight text-yellow-400" href="main.html">
+          tempo
+          <span class="block text-[9px] tracking-wide font-sans text-white mt-1">
+            MUSIC STORE
+          </span>
+        </a>
+        <div class="header-controls">
+          <button type="button" id="theme-button" class="header-button" aria-pressed="false">Dark theme</button>
+          <button type="button" id="burger" class="header-button" aria-label="Toggle navigation"
+            aria-controls="site-nav" aria-expanded="false">&#9776;</button>
+        </div>
+        <nav id="site-nav" class="site-nav flex-col md:flex-row gap-1 md:gap-8 w-full md:w-auto" aria-label="Main navigation">
+          <a href="main.html" class="block py-3 md:py-2 text-sm border-b-2 hover:border-yellow-400 transition
+            focus:outline-none focus:ring-4 focus:ring-yellow-400 border-transparent">
+            Home
+          </a>
+          <a href="store.html" class="block py-3 md:py-2 text-sm border-b-2 hover:border-yellow-400 transition
+            focus:outline-none focus:ring-4 focus:ring-yellow-400 border-transparent">
+            Store
+          </a>
+          <a href="learn.html" class="text-yellow-400 font-bold border-yellow-400 block py-3 md:py-2 text-sm
+            border-b-2 hover:border-yellow-400 transition focus:outline-none focus:ring-4 focus:ring-yellow-400" aria-current="page">
+            Learn
+          </a>
+          <a href="about.html" class="block py-3 md:py-2 text-sm border-b-2 hover:border-yellow-400 transition
+            focus:outline-none focus:ring-4 focus:ring-yellow-400 border-transparent">
+            About
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <!-- 5: one narrow vertical ordered list. -->
+      <section class="py-12 md:py-14 lg:py-16" aria-labelledby="learn-title">
+        <div class="w-[90%] max-w-[1120px] mx-auto">
+          <div class="max-w-3xl mb-10">
+            <p class="text-xs font-bold uppercase tracking-wide text-yellow-900 mb-5">
+              LESS PRESSURE. MORE PRACTICE.
+            </p>
+            <h1 id="learn-title" class="text-4xl md:text-5xl leading-tight font-bold mb-4">
+              A little practice. A new favourite song.
+            </h1>
+            <p class="mb-4">
+              Pick your instrument and take it one small step at a time. These friendly starting points and YouTube lessons will help you turn curiosity into your first notes.
+            </p>
+          </div>
+          <div class="learning-layout">
+            <div>
+              <h2 class="text-lg font-bold mb-3">Choose an instrument</h2>
+              <nav class="instrument-tabs" aria-label="Instruments">
+                <a class="instrument-tab" href="#guitar" aria-current="true">Acoustic Guitar</a>
+                <a class="instrument-tab" href="#electric">Electric Guitar</a>
+                <a class="instrument-tab" href="#bass">Bass Guitar</a>
+                <a class="instrument-tab" href="#keyboard">Keyboard</a>
+                <a class="instrument-tab" href="#drums">Drum Kit</a>
+                <a class="instrument-tab" href="#violin">Violin</a>
+                <a class="instrument-tab" href="#ukulele">Ukulele</a>
+              </nav>
+            </div>
+            <div>
+              <section id="guitar" class="instrument-panel" aria-labelledby="guitar-title">
+                <div class="lesson-heading">
+                  <img src="img/guitar.jpg" alt="Illustrative photograph of a acoustic guitar" width="600" height="600" class="lesson-photo">
+                  <h3 id="guitar-title" class="text-2xl font-bold">Acoustic Guitar</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="guitar-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="guitar-beginner" class="lesson-content">
+                  <p>Start by tuning the strings and finding a comfortable sitting position. Learn two easy chords, then practise changing between them with a slow, steady strum. A short song is a good first goal.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=yh6sPqDEZCY" target="_blank" rel="noopener noreferrer">JustinGuitar: your first chord</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="guitar-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="guitar-intermediate" class="lesson-content"><p>Switch between three chord shapes without stopping your strum.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="guitar-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="guitar-advanced" class="lesson-content"><p>Play the same chord progression with two different fingerpicking patterns.</p></div>
+              </section>
+              <section id="electric" class="instrument-panel is-hidden" aria-labelledby="electric-title">
+                <div class="lesson-heading">
+                  <img src="img/electric.jpg" alt="Illustrative photograph of a electric guitar" width="600" height="600" class="lesson-photo">
+                  <h3 id="electric-title" class="text-2xl font-bold">Electric Guitar</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="electric-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="electric-beginner" class="lesson-content">
+                  <p>Begin with tuning, a relaxed grip and a clean amplifier sound. Learn a simple chord shape and pick each string carefully. The first-chord lesson below works for both acoustic and electric guitar.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=yh6sPqDEZCY" target="_blank" rel="noopener noreferrer">JustinGuitar: first-chord basics</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="electric-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="electric-intermediate" class="lesson-content"><p>Alternate downstrokes and upstrokes through a short riff with a metronome.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="electric-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="electric-advanced" class="lesson-content"><p>Record a riff and listen for clean bends, muting and even timing.</p></div>
+              </section>
+              <section id="bass" class="instrument-panel is-hidden" aria-labelledby="bass-title">
+                <div class="lesson-heading">
+                  <img src="img/bass.jpg" alt="Illustrative photograph of a bass guitar" width="600" height="600" class="lesson-photo">
+                  <h3 id="bass-title" class="text-2xl font-bold">Bass Guitar</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="bass-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="bass-beginner" class="lesson-content">
+                  <p>Learn the names of the four strings, how to fret a note and how to pluck without tension. Start with a few notes played in time. Focus on an even rhythm before adding speed.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=7anFuDXV2j8" target="_blank" rel="noopener noreferrer">BassBuzz: your very first bass lesson</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="bass-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="bass-intermediate" class="lesson-content"><p>Play a root-and-fifth pattern against a slow drum beat.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="bass-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="bass-advanced" class="lesson-content"><p>Build a bass line with passing notes while keeping a steady groove.</p></div>
+              </section>
+              <section id="keyboard" class="instrument-panel is-hidden" aria-labelledby="keyboard-title">
+                <div class="lesson-heading">
+                  <img src="img/keyboard.jpg" alt="Illustrative photograph of a keyboard" width="600" height="600" class="lesson-photo">
+                  <h3 id="keyboard-title" class="text-2xl font-bold">Keyboard</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="keyboard-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="keyboard-beginner" class="lesson-content">
+                  <p>Find the groups of two and three black keys and locate middle C. Practise a short melody with one hand, then try a simple chord with the other. Play slowly and listen for even notes.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=tEtukfFv3Wk" target="_blank" rel="noopener noreferrer">Pianote: beginner piano lesson</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="keyboard-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="keyboard-intermediate" class="lesson-content"><p>Play a simple melody with your right hand over held chords in your left.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="keyboard-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="keyboard-advanced" class="lesson-content"><p>Try chord inversions so your left hand moves less between chords.</p></div>
+              </section>
+              <section id="drums" class="instrument-panel is-hidden" aria-labelledby="drums-title">
+                <div class="lesson-heading">
+                  <img src="img/drums.jpg" alt="Illustrative photograph of a drum kit" width="600" height="600" class="lesson-photo">
+                  <h3 id="drums-title" class="text-2xl font-bold">Drum Kit</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="drums-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="drums-beginner" class="lesson-content">
+                  <p>Start with a comfortable stool position and a relaxed stick grip. Count a slow four-beat rhythm and practise a basic beat on the hi-hat, snare and bass drum. Take your time coordinating your hands and feet.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=XeVLe4dX9V8" target="_blank" rel="noopener noreferrer">Drumeo: a first drum lesson</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="drums-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="drums-intermediate" class="lesson-content"><p>Add a simple fill at the end of every fourth bar without losing the beat.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="drums-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="drums-advanced" class="lesson-content"><p>Move the same groove between straight eighth notes and a shuffle.</p></div>
+              </section>
+              <section id="violin" class="instrument-panel is-hidden" aria-labelledby="violin-title">
+                <div class="lesson-heading">
+                  <img src="img/violin.jpg" alt="Illustrative photograph of a violin" width="600" height="600" class="lesson-photo">
+                  <h3 id="violin-title" class="text-2xl font-bold">Violin</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="violin-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="violin-beginner" class="lesson-content">
+                  <p>Learn the parts of the violin and how to hold the violin and bow. Begin with slow strokes on an open string. A teacher can help you choose the correct instrument size and check your posture.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=LmoGqzPmtUI" target="_blank" rel="noopener noreferrer">MakeLoveWithMusic: violin basics</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="violin-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="violin-intermediate" class="lesson-content"><p>Practise a one-octave scale with a drone to check your intonation.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="violin-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="violin-advanced" class="lesson-content"><p>Try the same scale with different bowings and add a simple position shift.</p></div>
+              </section>
+              <section id="ukulele" class="instrument-panel is-hidden" aria-labelledby="ukulele-title">
+                <div class="lesson-heading">
+                  <img src="img/ukulele.jpg" alt="Illustrative photograph of a ukulele" width="600" height="600" class="lesson-photo">
+                  <h3 id="ukulele-title" class="text-2xl font-bold">Ukulele</h3>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="ukulele-beginner" aria-expanded="false">Beginner</button></h4>
+                <div id="ukulele-beginner" class="lesson-content">
+                  <p>Tune the four strings and start with a simple chord such as C. Practise a gentle downward strum, then add another chord. Short songs and a steady rhythm make a useful starting point.</p>
+                  <a class="text-yellow-900 font-semibold underline" href="https://www.youtube.com/watch?v=NA0SvOREelg" target="_blank" rel="noopener noreferrer">Bernadette: your first ukulele lesson</a>
+                </div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="ukulele-intermediate" aria-expanded="false">Intermediate</button></h4>
+                <div id="ukulele-intermediate" class="lesson-content"><p>Keep a steady down-up strum as you change between three chords.</p></div>
+                <h4><button type="button" class="lesson-toggle" aria-controls="ukulele-advanced" aria-expanded="false">Advanced</button></h4>
+                <div id="ukulele-advanced" class="lesson-content"><p>Arrange a simple melody with alternating chords and picked notes.</p></div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6: a narrow introduction beside a nested 2-by-2 wrapping checklist. -->
+      <section class="py-12 md:py-14 lg:py-16 bg-yellow-50" aria-labelledby="practice-title">
+        <div class="w-[90%] max-w-[1120px] mx-auto flex flex-col md:flex-row items-start gap-6 lg:gap-16">
+          <div class="md:flex-1">
+            <p class="text-xs font-bold uppercase tracking-wide text-yellow-900 mb-5">
+              A LITTLE EVERY DAY
+            </p>
+            <h2 id="practice-title" class="text-2xl md:text-3xl leading-tight font-bold mb-4">
+              A small routine.
+              <br>
+              A little progress.
+            </h2>
+            <p class="mb-4">
+              A short practice session can be a lovely part of your day. Keep it simple, stay curious and give yourself time to learn.
+            </p>
+            <p class="text-xs leading-relaxed text-neutral-600">
+              Take a break if your hands or body feel uncomfortable.
+            </p>
+            <div class="practice-timer border-t border-neutral-200" aria-labelledby="timer-title">
+              <h3 id="timer-title" class="text-xl font-bold mb-3">Practice Timer</h3>
+              <label for="practice-duration" class="block font-bold mb-2">Duration</label>
+              <select id="practice-duration" class="field">
+                <option value="5">5 minutes</option>
+                <option value="10">10 minutes</option>
+                <option value="15">15 minutes</option>
+              </select>
+              <p id="practice-time" role="timer" class="practice-time">05:00</p>
+              <div class="slider-controls">
+                <button id="practice-start" type="button" class="control-button bg-yellow-400 text-neutral-900 font-bold">Start</button>
+                <button id="practice-pause" type="button" class="control-button" disabled>Pause</button>
+                <button id="practice-reset" type="button" class="control-button">Reset</button>
+              </div>
+              <p id="practice-status" class="font-bold mt-3" role="status"></p>
+            </div>
+          </div>
+          <div class="w-full md:flex-2 flex flex-wrap gap-5">
+            <article class="w-full md:w-[calc((100%-20px)/2)] p-6 bg-white border border-neutral-200 rounded
+              hover:shadow-xl hover:translate-y-[-3px] transition">
+              <h3 class="text-lg font-bold leading-tight mb-3">
+                01 / Get ready
+              </h3>
+              <p class="mb-4 text-sm text-neutral-600 mb-0">
+                Set up your instrument and find a comfortable position.
+              </p>
+            </article>
+            <article class="w-full md:w-[calc((100%-20px)/2)] p-6 bg-white border border-neutral-200 rounded
+              hover:shadow-xl hover:translate-y-[-3px] transition">
+              <h3 class="text-lg font-bold leading-tight mb-3">
+                02 / Play slowly
+              </h3>
+              <p class="mb-4 text-sm text-neutral-600 mb-0">
+                Focus on a clear sound and a steady rhythm.
+              </p>
+            </article>
+            <article class="w-full md:w-[calc((100%-20px)/2)] p-6 bg-white border border-neutral-200 rounded
+              hover:shadow-xl hover:translate-y-[-3px] transition">
+              <h3 class="text-lg font-bold leading-tight mb-3">
+                03 / Repeat a little
+              </h3>
+              <p class="mb-4 text-sm text-neutral-600 mb-0">
+                Work on one small part rather than a whole song at once.
+              </p>
+            </article>
+            <article class="w-full md:w-[calc((100%-20px)/2)] p-6 bg-white border border-neutral-200 rounded
+              hover:shadow-xl hover:translate-y-[-3px] transition">
+              <h3 class="text-lg font-bold leading-tight mb-3">
+                04 / End with music
+              </h3>
+              <p class="mb-4 text-sm text-neutral-600 mb-0">
+                Finish with something you enjoy playing.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-neutral-900 text-white pt-12 pb-6">
+      <div class="w-[90%] max-w-[1120px] mx-auto flex flex-col md:flex-row md:flex-wrap lg:flex-nowrap gap-8 lg:gap-12">
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <a class="text-4xl font-bold font-serif leading-tight text-yellow-400" href="main.html">
+            tempo
+            <span class="block text-[9px] tracking-wide font-sans text-white mt-1">
+              MUSIC STORE
+            </span>
+          </a>
+          <p class="mb-4 text-sm mt-4 mb-0">
+            Find your sound.
+            <br>
+            Make it your own.
+          </p>
+          <p class="text-xs text-neutral-400 mt-4">
+            A fictional store for a student project.
+          </p>
+        </div>
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <h2 class="text-sm font-bold text-yellow-400 mb-4">
+            Explore
+          </h2>
+          <nav aria-label="Footer navigation" class="flex flex-col gap-1 text-sm">
+            <a href="main.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              Home
+            </a>
+            <a href="store.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              Store
+            </a>
+            <a href="learn.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              Learn
+            </a>
+            <a href="about.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              About
+            </a>
+          </nav>
+        </div>
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <h2 class="text-sm font-bold text-yellow-400 mb-4">
+            Visit
+            &amp;
+            contact
+          </h2>
+          <address class="not-italic text-sm leading-relaxed">
+            12 Melody Street, Almaty
+            <br>
+            <a href="mailto:hello@tempo.example.com" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              hello@tempo.example.com
+            </a>
+          </address>
+          <p class="mb-4 text-sm mt-4 mb-0">
+            Mon - Sat: 10:00 - 19:00
+            <br>
+            Sunday: closed
+          </p>
+        </div>
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <h2 class="text-sm font-bold text-yellow-400 mb-4">
+            Follow the music
+          </h2>
+          <ul class="list-none p-0 text-sm">
+            <li class="mb-1">
+              <a href="https://www.instagram.com/" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+                Instagram
+              </a>
+            </li>
+            <li class="mb-1">
+              <a href="https://www.youtube.com/" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+                YouTube
+              </a>
+            </li>
+            <li class="mb-1">
+              <a href="https://www.facebook.com/" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+                Facebook
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="w-[90%] max-w-[1120px] mx-auto border-t border-neutral-700 mt-10 pt-4 text-xs text-neutral-400">
+        &copy;
+        2026 Tempo Music Store. Student project.
+      </div>
+    </footer>
+  </body>
+</html>

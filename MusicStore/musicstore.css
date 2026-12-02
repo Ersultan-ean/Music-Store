@@ -1,0 +1,447 @@
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.header-button {
+  padding: .4rem .7rem;
+  border: 1px solid #737373;
+  border-radius: .25rem;
+  color: #facc15;
+}
+
+.header-button:hover,
+.header-button[aria-pressed="true"] {
+  background: #404040;
+}
+
+#burger {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  font-size: 1.25rem;
+}
+
+.site-nav {
+  display: none;
+}
+
+.site-nav.open {
+  display: flex;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  padding: 1.5rem;
+}
+
+.product-photo {
+  width: 100%;
+  height: 15rem;
+  object-fit: contain;
+  background: white;
+  border-radius: .25rem;
+}
+
+.card-link {
+  display: block;
+  width: fit-content;
+  margin-top: .5rem;
+}
+
+@media (min-width: 768px) {
+  #burger {
+    display: none;
+  }
+
+  .site-nav {
+    display: flex;
+  }
+
+  .header-controls {
+    order: 1;
+  }
+
+  .product-card {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .product-photo {
+    width: 9rem;
+    height: 11rem;
+  }
+
+  .product-actions {
+    width: 9rem;
+  }
+}
+
+.field {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  padding: .6rem .75rem;
+  color: #171717;
+  background: #fff;
+  border: 1px solid #737373;
+  border-radius: .25rem;
+}
+
+.field:focus-visible,
+.header-button:focus-visible,
+.card-link:focus-visible,
+.control-button:focus-visible,
+.instrument-tab:focus-visible,
+.lesson-toggle:focus-visible,
+#instrument-slider:focus-visible,
+.consultation-form button:focus-visible {
+  outline: 3px solid #ca8a04;
+  outline-offset: 2px;
+}
+
+.field.invalid {
+  border-color: #b91c1c;
+}
+
+.field-error {
+  color: #b91c1c;
+  font-size: .875rem;
+}
+
+.field-error:not(:empty) {
+  margin-top: .25rem;
+}
+
+body.dark-theme {
+  background-color: #171717;
+  color: #fafafa;
+}
+
+.dark-theme header,
+.dark-theme footer {
+  background-color: #0a0a0a;
+}
+
+.dark-theme main .bg-white,
+.dark-theme main .bg-yellow-50,
+.dark-theme main .bg-neutral-50,
+.dark-theme main .bg-neutral-100 {
+  background-color: #262626;
+}
+
+.dark-theme main .border-neutral-200 {
+  border-color: #525252;
+}
+
+.dark-theme main .text-neutral-600,
+.dark-theme main .text-neutral-700 {
+  color: #d4d4d4;
+}
+
+.dark-theme main .text-yellow-900,
+.dark-theme main .text-yellow-900:hover {
+  color: #fde047;
+}
+
+.dark-theme main .field {
+  background: #171717;
+  color: #fafafa;
+}
+
+.dark-theme .field.invalid {
+  border-color: #fca5a5;
+}
+
+.dark-theme .field-error {
+  color: #fca5a5;
+}
+
+/* Shared interactive states */
+.is-hidden {
+    display: none;
+}
+
+.control-button {
+    padding: .45rem .75rem;
+    border: 1px solid #737373;
+    border-radius: .25rem;
+}
+
+.control-button.is-active {
+    color: #171717;
+    background: #facc15;
+    border-color: #facc15;
+}
+
+.control-button:disabled {
+    opacity: .55;
+}
+
+/* Main */
+.featured-layout {
+    display: grid;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.slider-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: .75rem;
+}
+
+.instrument-slide img {
+    display: block;
+    width: 100%;
+    height: clamp(13rem, 30vw, 22rem);
+    object-fit: contain;
+    background: #fff;
+}
+
+/* Store */
+.catalogue-layout {
+    display: grid;
+    align-items: start;
+    gap: 1.5rem;
+}
+
+.catalogue-filters {
+    padding: 1.25rem;
+}
+
+.catalogue-results {
+    min-width: 0;
+}
+
+.catalogue-filters .field {
+    max-width: none;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .product-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-photo,
+    .product-actions {
+        width: 100%;
+    }
+}
+
+/* Learn */
+.learning-layout {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.instrument-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+}
+
+.instrument-tab {
+    display: block;
+    padding: .6rem .8rem;
+    border-left: 3px solid transparent;
+}
+
+.instrument-tab:hover,
+.instrument-tab[aria-current="true"] {
+    border-color: #ca8a04;
+    background: #fef9c3;
+    color: #171717;
+}
+
+.instrument-tab[aria-current="true"] {
+    font-weight: bold;
+}
+
+.instrument-panel {
+    border-top: 3px solid #ca8a04;
+    padding-top: 1rem;
+}
+
+.lesson-heading {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-bottom: 1rem;
+}
+
+.lesson-photo {
+    flex: none;
+    width: 6rem;
+    height: 6rem;
+    object-fit: contain;
+    background: #fff;
+}
+
+.lesson-toggle {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: .85rem .25rem;
+    border-top: 1px solid #737373;
+    font-weight: bold;
+    text-align: left;
+}
+
+.lesson-toggle::after {
+    content: "+";
+}
+
+.lesson-toggle[aria-expanded="true"]::after {
+    content: "−";
+}
+
+.lesson-toggle[aria-expanded="true"],
+.lesson-content.is-open {
+    background-color: #fefce8;
+    padding-left: .75rem;
+    padding-right: .75rem;
+}
+
+.dark-theme .lesson-toggle[aria-expanded="true"],
+.dark-theme .lesson-content.is-open {
+    background-color: #262626;
+}
+
+.lesson-content {
+    display: none;
+    padding: 0 .25rem 1rem;
+}
+
+.lesson-content.is-open {
+    display: block;
+}
+
+.lesson-content a {
+    display: inline-block;
+    margin-top: .5rem;
+}
+
+/* About */
+.about-intro {
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.about-photo {
+    width: 100%;
+    height: clamp(13rem, 29vw, 22rem);
+    object-fit: cover;
+}
+
+.store-timeline {
+    border-left: 3px solid #ca8a04;
+    padding-left: 1rem;
+}
+
+.store-timeline li + li {
+    margin-top: .75rem;
+}
+
+.consultation-layout {
+    display: grid;
+    align-items: start;
+    gap: 1.5rem;
+}
+
+.consultation-form {
+    min-width: 0;
+    padding: clamp(1rem, 3vw, 2rem);
+}
+
+.consultation-form .field {
+    max-width: none;
+}
+
+.consultation-form textarea {
+    resize: vertical;
+}
+
+.dark-theme .consultation-form input[type="date"] {
+    color-scheme: dark;
+}
+
+@media (min-width: 768px) {
+    .featured-layout,
+    .about-intro,
+    .consultation-layout {
+        grid-template-columns: 2fr 3fr;
+    }
+
+    .catalogue-layout {
+        grid-template-columns: minmax(10rem, 1fr) minmax(0, 3.5fr);
+    }
+
+    .learning-layout {
+        grid-template-columns: 13rem minmax(0, 1fr);
+    }
+
+    .instrument-tabs {
+        flex-direction: column;
+    }
+}
+
+.instrument-finder {
+    padding-top: 1.5rem;
+}
+
+.finder-controls {
+    display: grid;
+    align-items: end;
+    gap: .75rem;
+    margin-top: 1rem;
+}
+
+.finder-controls button {
+    min-height: 3rem;
+}
+
+.finder-result:not(.is-hidden) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+    padding: 1rem;
+}
+
+.finder-result img {
+    width: 7.5rem;
+    height: 7.5rem;
+    object-fit: contain;
+    background: white;
+}
+
+.finder-result div {
+    flex: 1 1 12rem;
+}
+
+.practice-timer {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+}
+
+.practice-time {
+    margin-top: .5rem;
+    font-size: 2rem;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 768px) {
+    .finder-controls {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto auto;
+    }
+}

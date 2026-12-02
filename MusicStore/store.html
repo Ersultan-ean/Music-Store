@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tempo Music Store: instruments and simple guides for your first steps in music.">
+    <title>
+      Store | Tempo Music Store
+    </title>
+    <script src="js/tailwind.js"></script>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="musicstore.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/store.js" defer></script>
+  </head>
+  <body class="bg-neutral-50 text-neutral-900 font-sans text-base leading-relaxed">
+    <a class="absolute top-[-80px] left-4 bg-white text-black px-4 py-2
+      focus:top-2 hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400" href="#main-content">
+      Skip to content
+    </a>
+    <header class="bg-neutral-900 text-white border-b border-neutral-700">
+      <div class="w-[90%] max-w-[1120px] mx-auto flex flex-wrap justify-between items-center
+        gap-4 min-h-[90px] py-4 md:py-0">
+        <a class="text-4xl font-bold font-serif leading-tight text-yellow-400" href="main.html">
+          tempo
+          <span class="block text-[9px] tracking-wide font-sans text-white mt-1">
+            MUSIC STORE
+          </span>
+        </a>
+        <div class="header-controls">
+          <button type="button" id="theme-button" class="header-button" aria-pressed="false">Dark theme</button>
+          <button type="button" id="burger" class="header-button" aria-label="Toggle navigation"
+            aria-controls="site-nav" aria-expanded="false">&#9776;</button>
+        </div>
+        <nav id="site-nav" class="site-nav flex-col md:flex-row gap-1 md:gap-8 w-full md:w-auto" aria-label="Main navigation">
+          <a href="main.html" class="block py-3 md:py-2 text-sm border-b-2 hover:border-yellow-400 transition
+            focus:outline-none focus:ring-4 focus:ring-yellow-400 border-transparent">
+            Home
+          </a>
+          <a href="store.html" class="text-yellow-400 font-bold border-yellow-400 block py-3 md:py-2 text-sm
+            border-b-2 hover:border-yellow-400 transition focus:outline-none focus:ring-4 focus:ring-yellow-400" aria-current="page">
+            Store
+          </a>
+          <a href="learn.html" class="block py-3 md:py-2 text-sm border-b-2 hover:border-yellow-400 transition
+            focus:outline-none focus:ring-4 focus:ring-yellow-400 border-transparent">
+            Learn
+          </a>
+          <a href="about.html" class="block py-3 md:py-2 text-sm border-b-2 hover:border-yellow-400 transition
+            focus:outline-none focus:ring-4 focus:ring-yellow-400 border-transparent">
+            About
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <!-- 3: a vertical catalogue: photograph, description and price in each row. -->
+      <section class="py-12 md:py-14 lg:py-16" aria-labelledby="store-title">
+        <div class="w-[90%] max-w-[1120px] mx-auto">
+          <div class="max-w-3xl mb-10">
+            <p class="text-xs font-bold uppercase tracking-wide text-yellow-900 mb-5">
+              THE INSTRUMENT COLLECTION
+            </p>
+            <h1 id="store-title" class="text-4xl md:text-5xl leading-tight font-bold mb-4">
+              Meet your next instrument.
+            </h1>
+            <p class="mb-4">
+              Explore instruments and equipment for your first steps in music.
+            </p>
+          </div>
+          <div class="catalogue-layout">
+            <div class="catalogue-filters bg-yellow-50">
+              <label for="catalogue-search" class="block font-bold mb-2">Search products</label>
+              <input id="catalogue-search" class="field mb-4" type="search" placeholder="Try guitar or strings" disabled>
+              <label for="catalogue-category" class="block font-bold mb-2">Category</label>
+              <select id="catalogue-category" class="field mb-4" disabled>
+                <option value="">All categories</option>
+              </select>
+              <label for="catalogue-sort" class="block font-bold mb-2">Sort by</label>
+              <select id="catalogue-sort" class="field" disabled>
+                <option value="">Catalogue order</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="name-asc">Name: A–Z</option>
+                <option value="name-desc">Name: Z–A</option>
+              </select>
+              <button type="button" id="catalogue-reset" class="control-button mt-4" disabled>Reset Filters</button>
+            </div>
+            <div class="catalogue-results">
+              <p id="catalogue-status" class="mb-4" role="status">Loading products…</p>
+              <div id="catalogue" class="mb-6"></div>
+            </div>
+          </div>
+          <p class="text-xs leading-relaxed text-neutral-600">
+            Illustrative photographs, products and prices for this student project. No online checkout.
+          </p>
+        </div>
+      </section>
+      <!-- 4: a full-width semantic data table. -->
+      <section class="py-12 md:py-14 lg:py-16 bg-yellow-50" aria-labelledby="compare-title">
+        <div class="w-[90%] max-w-[1120px] mx-auto">
+          <p class="text-xs font-bold uppercase tracking-wide text-yellow-900 mb-5">
+            BEFORE YOU CHOOSE
+          </p>
+          <h2 id="compare-title" class="text-2xl md:text-3xl leading-tight font-bold mb-4">
+            Which one fits your music?
+          </h2>
+          <p class="mb-4">
+            Compare how you would use each instrument.
+          </p>
+          <div class="overflow-x-auto mt-8" tabindex="0" role="region" aria-label="Instrument comparison; scroll horizontally on small screens">
+            <table class="w-full min-w-[630px] text-sm bg-white border-collapse">
+              <caption class="text-left text-neutral-600 pb-4">
+                Beginner instrument guide
+              </caption>
+              <thead class="bg-neutral-900 text-white">
+                <tr>
+                  <th scope="col" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Instrument
+                  </th>
+                  <th scope="col" class="text-left px-5 py-5 border-b border-neutral-200">
+                    A good starting goal
+                  </th>
+                  <th scope="col" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Practice setup
+                  </th>
+                  <th scope="col" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Useful extra
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Acoustic Guitar
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Chords and songs
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    No amplifier needed
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Tuner and spare strings
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Electric Guitar
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Riffs and amplified melodies
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Amplifier needed
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Amplifier and cable
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Bass Guitar
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Grooves and steady rhythm
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Amplifier needed
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Bass amplifier and cable
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Keyboard
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Melodies and harmony
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Headphone practice
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Stand and headphones
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Drum Kit
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Beats and coordination
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Room for practice
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Drumsticks and a stool
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Violin
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Bowing and melodies
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Different sizes
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Bow and rosin
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="text-left px-5 py-5 border-b border-neutral-200">
+                    Ukulele
+                  </th>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Simple chords and songs
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    No amplifier needed
+                  </td>
+                  <td class="text-left px-5 py-5 border-b border-neutral-200">
+                    Tuner and a soft case
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="text-xs leading-relaxed text-neutral-600 mt-4 text-xs text-neutral-600">
+            Not sure yet? Read our
+            <a href="learn.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              getting started guide
+            </a>
+            .
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-neutral-900 text-white pt-12 pb-6">
+      <div class="w-[90%] max-w-[1120px] mx-auto flex flex-col md:flex-row md:flex-wrap lg:flex-nowrap gap-8 lg:gap-12">
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <a class="text-4xl font-bold font-serif leading-tight text-yellow-400" href="main.html">
+            tempo
+            <span class="block text-[9px] tracking-wide font-sans text-white mt-1">
+              MUSIC STORE
+            </span>
+          </a>
+          <p class="mb-4 text-sm mt-4 mb-0">
+            Find your sound.
+            <br>
+            Make it your own.
+          </p>
+          <p class="text-xs text-neutral-400 mt-4">
+            A fictional store for a student project.
+          </p>
+        </div>
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <h2 class="text-sm font-bold text-yellow-400 mb-4">
+            Explore
+          </h2>
+          <nav aria-label="Footer navigation" class="flex flex-col gap-1 text-sm">
+            <a href="main.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              Home
+            </a>
+            <a href="store.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              Store
+            </a>
+            <a href="learn.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              Learn
+            </a>
+            <a href="about.html" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              About
+            </a>
+          </nav>
+        </div>
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <h2 class="text-sm font-bold text-yellow-400 mb-4">
+            Visit
+            &amp;
+            contact
+          </h2>
+          <address class="not-italic text-sm leading-relaxed">
+            12 Melody Street, Almaty
+            <br>
+            <a href="mailto:hello@tempo.example.com" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+              hello@tempo.example.com
+            </a>
+          </address>
+          <p class="mb-4 text-sm mt-4 mb-0">
+            Mon - Sat: 10:00 - 19:00
+            <br>
+            Sunday: closed
+          </p>
+        </div>
+        <div class="w-full md:w-[calc((100%-32px)/2)] lg:flex-1">
+          <h2 class="text-sm font-bold text-yellow-400 mb-4">
+            Follow the music
+          </h2>
+          <ul class="list-none p-0 text-sm">
+            <li class="mb-1">
+              <a href="https://www.instagram.com/" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+                Instagram
+              </a>
+            </li>
+            <li class="mb-1">
+              <a href="https://www.youtube.com/" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+                YouTube
+              </a>
+            </li>
+            <li class="mb-1">
+              <a href="https://www.facebook.com/" class="hover:underline focus:outline-none focus:ring-4 focus:ring-yellow-400">
+                Facebook
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="w-[90%] max-w-[1120px] mx-auto border-t border-neutral-700 mt-10 pt-4 text-xs text-neutral-400">
+        &copy;
+        2026 Tempo Music Store. Student project.
+      </div>
+    </footer>
+  </body>
+</html>
